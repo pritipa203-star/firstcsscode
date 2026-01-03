@@ -1,0 +1,120 @@
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body{
+    color:#333;
+    font-family: Arial;
+    line-height: 1.6;
+}
+
+.container{
+    width: 1200px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.header{
+   
+    color: white;
+    padding: 1.5rem;
+    position:fixed;
+    top:0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: black;
+}
+
+.nav-link{
+    display: flex;
+    gap: 4rem;
+    list-style: none;
+}
+
+.nav-link a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.4rem;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.nav-link a:hover{
+    background-color: rgb(34, 78, 33);
+    color: white;
+}
+
+.user h3{
+    font-size: 1.3rem;
+    font-weight: 1.5;
+    padding: 0.5rem;
+    color:white;
+    background-color: rgb(47, 122, 159);
+    border-radius: 6px;
+}
+
+.hero{
+    margin-top:150px;
+    padding: 2.5rem;
+    background-color: #ddd;
+}
+
+.hero-content{
+    display:grid;
+    height: 400px;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.hero-text h2{
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 2rem;
+}
+
+.hero-text h3{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: rgb(25, 111, 181);
+    margin-bottom: 2rem;
+}
+
+.hero-text p{
+    letter-spacing:0.05rem;
+    font-size: 1.1rem;
+    margin-bottom: 2.5rem;
+    color:#2c3e2c;
+}
+
+.hero-text h4{
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 5px;
+    background-color: cadetblue;
+    display: inline;
+    padding: 1rem;
+}
+
+.image img{
+    height:400px;
+    width: 600px;
+    border-radius: 6px;
+    object-fit: cover;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.3);
+}
